@@ -1,5 +1,5 @@
 i = 3
-saldo = 0
+saldo = 1000
 
 def cajero(saldo):
     retiro = 0
@@ -43,4 +43,5 @@ while i != 0:
         i -= 1
         print(f"\nCódigo incorrecto, te quedan {i} intentos")
         if i == 0:
+
             print("Llamando a seguridad...")
